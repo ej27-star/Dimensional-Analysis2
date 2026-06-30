@@ -1,0 +1,11 @@
+"""Single place for tunable default values used across the app."""
+
+DEFAULT_PPI = 96.0
+DEFAULT_TEXT_SIZE = 16
+DEFAULT_MIN_CONTOUR_AREA = 50
+DEFAULT_SIGMA = 0.33
+DEFAULT_MORPH_ITERS = 2
+MIN_SCALE = 0.2
+MAX_SCALE = 4.0
+TEMP_MARKER_RADIUS = 4
+LINE_COLOR_DEFAULT = "red"
